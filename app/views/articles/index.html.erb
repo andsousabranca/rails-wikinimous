@@ -1,0 +1,13 @@
+<h1>My articles</h1>
+
+<ul>
+  <% @articles.each do |article| %>
+    <li>
+      <%= link_to article_path(article.id) do %>
+        <%= article.title %> 
+      <% end %>  
+      is about <%= article.content %>
+    </li> 
+  <% end %>
+</ul>
+    
